@@ -3,9 +3,11 @@ A custom-built, networked home automation system designed to control residential
 
 This project implements a central "Hub" thermostat using the Arduino Giga R1 WiFi and the Giga Display Shield. It features a responsive touchscreen interface built with LVGL, automated day/night scheduling, and UDP network communication to manage a secondary remote thermostat (Garage Unit).
 
-![IMG_2008](https://github.com/user-attachments/assets/8a10776c-571d-4681-8674-cde96e3940c7)
-![IMG_2007](https://github.com/user-attachments/assets/d36af019-0065-4443-b744-3145bab04f7c)
-![IMG_2006](https://github.com/user-attachments/assets/26628a1b-7104-4982-bbfa-ab46dbb29088)
+![IMG_2006](https://github.com/user-attachments/assets/06bb38fc-2a16-4772-bd06-672122e23599)
+![IMG_2007](https://github.com/user-attachments/assets/538b0be8-27dc-4ec0-98b8-73e4acb9863b)
+![IMG_2008](https://github.com/user-attachments/assets/08e4b0fa-cba5-42f3-b017-bbaab33cfdbf)
+
+
 
 
 Touchscreen GUI: A custom interface built with the LVGL library allows users to view current temperatures, adjust setpoints, and toggle settings.
